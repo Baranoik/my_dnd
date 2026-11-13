@@ -13,15 +13,33 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/Без названия.md",
+                "file": "Templates/нип.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
+              "title": "нип"
+            }
+          },
+          {
+            "id": "9831b769407279e7",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Без названия.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
               "title": "Без названия"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -208,8 +226,11 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "17c022e8741adc08",
+  "active": "a47c87eb1045b819",
   "lastOpenFiles": [
+    "Без названия.canvas",
+    "Без названия.md",
+    "Без названия 1.base",
     "Templates/нип.md",
     "Templates/Без названия.md",
     "летописи/on.10(+B).md",
@@ -235,10 +256,6 @@
     "Клан Пестиленс.md",
     "Клан Моулдер.md",
     "Клан Морс.md",
-    "карта +-.md",
-    "Душеки.md",
-    "Без названия 1.base",
-    "Без названия.canvas",
     "Без названия.base",
     "Templates",
     "рассы",
