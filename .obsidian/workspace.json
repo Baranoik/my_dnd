@@ -25,17 +25,14 @@
             "id": "9831b769407279e7",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Без названия.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "идеи/шаблон для ии.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Без названия"
+              "icon": "lucide-file",
+              "title": "шаблон для ии"
             }
           }
         ],
@@ -226,11 +223,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "a47c87eb1045b819",
+  "active": "9831b769407279e7",
   "lastOpenFiles": [
+    "Без названия 1.base",
+    "идеи/шаблон для ии.md",
+    "Без названия.base",
     "Без названия.canvas",
     "Без названия.md",
-    "Без названия 1.base",
     "Templates/нип.md",
     "Templates/Без названия.md",
     "летописи/on.10(+B).md",
@@ -255,8 +254,6 @@
     "Клан Серых Провидцев.md",
     "Клан Пестиленс.md",
     "Клан Моулдер.md",
-    "Клан Морс.md",
-    "Без названия.base",
     "Templates",
     "рассы",
     "Нипы",
