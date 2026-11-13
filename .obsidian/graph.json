@@ -8,51 +8,37 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "tag:#start",
+      "query": "tag:#start  ",
       "color": {
         "a": 1,
-        "rgb": 5431378
-      }
-    },
-    {
-      "query": "tag:#город  ",
-      "color": {
-        "a": 1,
-        "rgb": 10354688
-      }
-    },
-    {
-      "query": "tag:#организация  ",
-      "color": {
-        "a": 1,
-        "rgb": 16114805
+        "rgb": 326144
       }
     },
     {
       "query": "path:летописи  ",
       "color": {
         "a": 1,
-        "rgb": 3807281
+        "rgb": 5374032
       }
     },
     {
       "query": "path:Нипы  ",
       "color": {
         "a": 1,
-        "rgb": 16449791
+        "rgb": 16711888
       }
     }
   ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1.11441951219512,
+  "nodeSizeMultiplier": 1.14291358024691,
   "lineSizeMultiplier": 1,
   "collapse-forces": true,
-  "centerStrength": 0.600390243902439,
-  "repelStrength": 11.3804713804714,
+  "centerStrength": 0.683555555555556,
+  "repelStrength": 11.9349155352886,
   "linkStrength": 1,
-  "linkDistance": 168,
-  "scale": 0.3213363529157235,
+  "linkDistance": 152,
+  "scale": 0.1423443210111241,
   "close": true
 }

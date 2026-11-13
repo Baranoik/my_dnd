@@ -1,52 +1,38 @@
 {
   "main": {
-    "id": "8c20359503ab8afc",
+    "id": "45e8c65024c205e5",
     "type": "split",
     "children": [
       {
-        "id": "c188b0fdb83a2f94",
+        "id": "8beed21a8d9a9b48",
         "type": "tabs",
         "children": [
           {
-            "id": "92cf41a7d4ba4741",
+            "id": "17c022e8741adc08",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
-            }
-          },
-          {
-            "id": "d0a445c17aae94d6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "on.11.md",
-                "mode": "source",
-                "source": false
-              },
               "icon": "lucide-file",
-              "title": "on.11"
+              "title": "Новая вкладка"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "1992dc0ee12659aa",
+    "id": "8c3a57856615ec28",
     "type": "split",
     "children": [
       {
-        "id": "2f7b8bdf7e6d61c7",
+        "id": "d2644239bf600a13",
         "type": "tabs",
+        "dimension": 62.93103448275862,
         "children": [
           {
-            "id": "136d756cba82381e",
+            "id": "a47c87eb1045b819",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -61,7 +47,7 @@
             }
           },
           {
-            "id": "45d306df6bf7fc0d",
+            "id": "9b6abe2b31c35c5e",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -78,7 +64,7 @@
             }
           },
           {
-            "id": "00b8b2b3005368ab",
+            "id": "4687387e70195b68",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -91,21 +77,38 @@
             }
           }
         ]
+      },
+      {
+        "id": "a6556fd559858fec",
+        "type": "tabs",
+        "dimension": 37.06896551724138,
+        "children": [
+          {
+            "id": "9fc34f879e8460aa",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
     "width": 300
   },
   "right": {
-    "id": "044a6cd61d81b0ff",
+    "id": "88e86231db129102",
     "type": "split",
     "children": [
       {
-        "id": "977fb57c9a2108ae",
+        "id": "712e2b2ad90e34b5",
         "type": "tabs",
         "children": [
           {
-            "id": "24583faa5a44d62b",
+            "id": "daf98fe028ef916e",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -124,7 +127,7 @@
             }
           },
           {
-            "id": "e4b1a089b43aad05",
+            "id": "4652c59d3f26aec0",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -138,7 +141,7 @@
             }
           },
           {
-            "id": "f13c92eb54519f5c",
+            "id": "71ce32980ff93012",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -153,7 +156,7 @@
             }
           },
           {
-            "id": "aad83e1551039779",
+            "id": "c9d4f866870eecea",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -167,7 +170,7 @@
             }
           },
           {
-            "id": "53f7ed7330d598c6",
+            "id": "534e4994d021343a",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -200,25 +203,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d0a445c17aae94d6",
+  "active": "9fc34f879e8460aa",
   "lastOpenFiles": [
     "летописи/on.10(+B).md",
-    "летописи/on.09.md",
-    "летописи/on.08.md",
-    "летописи/on.07.md",
+    "Добро пожаловать.md",
+    "README.md",
+    "Pasted image 20260912011244.png",
     "on.11.md",
-    "летописи/on.06.md",
-    "летописи/on.05.md",
-    "летописи/on.04.md",
-    "летописи/on.03.md",
-    "летописи/on.02.md",
-    "летописи/on.01.md",
-    "летописи/0.md",
-    "летописи/of.01.md",
-    "летописи/of.02.md",
-    "летописи/of.03.md",
-    "летописи/of.04.md",
-    "летописи/of.05.md",
+    "of.10(A.G.P.F).md",
     "Штальштадт (Stalstadt).md",
     "Франтишек.md",
     "Рэйксгвардия.md",
@@ -228,15 +220,30 @@
     "Околос.md",
     "Новый Нульн (Neues Nuln).md",
     "Некко.md",
+    "Лэтзтвальд (Letztwald).md",
+    "Лориллы.md",
+    "Клан Эшин.md",
+    "Клан Скрайр.md",
+    "Клан Серых Провидцев.md",
+    "Клан Пестиленс.md",
+    "Клан Моулдер.md",
+    "Клан Морс.md",
+    "карта +-.md",
+    "Душеки.md",
+    "Без названия 1.base",
     "Без названия.canvas",
     "Без названия.base",
-    "Без названия 1.base",
-    "Pasted image 20260912011244.png",
+    "Templates/нип.md",
+    "Templates/ccылка.md",
+    "Templates",
     "рассы",
     "Нипы",
     "летописи",
     "идеи",
-    "Templates",
-    "my dnd"
+    "my_dnd/рассы",
+    "my_dnd/летописи",
+    "my_dnd/идеи",
+    "my_dnd/Без названия.canvas",
+    "my_dnd/Pasted image 20260912011244.png"
   ]
 }
