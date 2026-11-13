@@ -8,6 +8,13 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
+      "query": "tag:#inprogress  ",
+      "color": {
+        "a": 1,
+        "rgb": 65518
+      }
+    },
+    {
       "query": "tag:#start  ",
       "color": {
         "a": 1,
