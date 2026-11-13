@@ -11,10 +11,14 @@
             "id": "17c022e8741adc08",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Templates/нип.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "нип"
             }
           }
         ]
@@ -203,7 +207,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9fc34f879e8460aa",
+  "active": "17c022e8741adc08",
   "lastOpenFiles": [
     "летописи/on.10(+B).md",
     "Добро пожаловать.md",
