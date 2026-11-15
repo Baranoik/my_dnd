@@ -34,6 +34,13 @@
         "a": 1,
         "rgb": 16711888
       }
+    },
+    {
+      "query": "path:лор_",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
     }
   ],
   "collapse-display": true,
@@ -46,6 +53,6 @@
   "repelStrength": 11.9349155352886,
   "linkStrength": 1,
   "linkDistance": 152,
-  "scale": 0.06669038857278804,
+  "scale": 0.12771374995138216,
   "close": true
 }
