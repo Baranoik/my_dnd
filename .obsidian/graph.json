@@ -1,11 +1,11 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "tag:#inprogress  ",
@@ -53,6 +53,6 @@
   "repelStrength": 11.9349155352886,
   "linkStrength": 1,
   "linkDistance": 152,
-  "scale": 0.25927604101624646,
+  "scale": 0.08599810054711654,
   "close": true
 }
