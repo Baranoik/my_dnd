@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Нипы/Кхорновы владения/Рактак Вольный.md",
+                "file": "Templates/нип.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Рактак Вольный"
+              "title": "нип"
             }
           },
           {
@@ -59,7 +59,8 @@
               "title": "Кхорн"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -137,6 +138,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Templates/нип.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -155,6 +157,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Templates/нип.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -197,6 +200,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Templates/нип.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -246,11 +250,11 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d0b92e600900b859",
+  "active": "fb0222873cfbc4d8",
   "lastOpenFiles": [
+    "Нипы/Кхорновы владения/Рактак Вольный.md",
     "Templates/нип.md",
     "Нипы/Кхорновы владения/Сонечка.md",
-    "Нипы/Кхорновы владения/Рактак Вольный.md",
     "Нипы/Тимерия/Джо.md",
     "Нипы/Кхорновы владения/Кхорн.md",
     "лор_/Кхорновы владения/История Кхорновых владений.md",
