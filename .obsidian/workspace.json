@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Нипы/Без названия.md",
+                "file": "Нипы/Ночли.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Без названия"
+              "title": "Ночли"
             }
           },
           {
@@ -145,7 +145,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Нипы/Без названия.md",
+                "file": "Нипы/Ночли.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -164,7 +164,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Нипы/Без названия.md",
+                "file": "Нипы/Ночли.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -207,7 +207,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Нипы/Без названия.md",
+                "file": "Нипы/Ночли.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -260,7 +260,7 @@
   "active": "225f1ad87a2d5535",
   "lastOpenFiles": [
     "Нипы/Шнырк.md",
-    "Нипы/Без названия.md",
+    "Нипы/Ночли.md",
     "Нипы/Марта.md",
     "Нипы/Бальтазар Корвус.md",
     "Нипы/Тимерия/Джо.md",
