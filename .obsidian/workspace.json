@@ -4,49 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "4af747147ce3437c",
+        "id": "79c0add9747bd535",
         "type": "tabs",
         "children": [
           {
-            "id": "225f1ad87a2d5535",
+            "id": "d0b92e600900b859",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Нипы/Шнырк.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Шнырк"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           },
           {
-            "id": "d2a0e45b5a557512",
+            "id": "625b1105913062c3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Нипы/Бальтазар Корвус.md",
+                "file": "идеи/1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Бальтазар Корвус"
-            }
-          },
-          {
-            "id": "57efe38f38663340",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Нипы/Тимерия/Джо.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Джо"
+              "title": "1"
             }
           }
         ]
@@ -61,7 +43,6 @@
       {
         "id": "da493d01d92f0129",
         "type": "tabs",
-        "dimension": 66.32200886262925,
         "children": [
           {
             "id": "a932f3c341c5b04f",
@@ -109,23 +90,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "6fda3bbe990e9401",
-        "type": "tabs",
-        "dimension": 33.67799113737075,
-        "children": [
-          {
-            "id": "819fa28976939e5d",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
-            }
-          }
-        ]
       }
     ],
     "direction": "horizontal",
@@ -145,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Нипы/Шнырк.md",
+                "file": "Нипы/Шнырктар.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -164,7 +128,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Нипы/Шнырк.md",
+                "file": "Нипы/Шнырктар.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -207,7 +171,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Нипы/Шнырк.md",
+                "file": "Нипы/Шнырктар.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -237,7 +201,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -253,38 +217,37 @@
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
       "bases:Создать новую базу": false,
-      "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "225f1ad87a2d5535",
+  "active": "d0b92e600900b859",
   "lastOpenFiles": [
-    "Нипы/Марта.md",
     "Нипы/Шнырк.md",
-    "Нипы/Бальтазар Корвус.md",
-    "Нипы/Тимерия/Джо.md",
     "Нипы/Териан Вагнер.md",
-    "Нипы/Шнырктар.md",
-    "Нипы/Деревянные Болота/Удмур.md",
-    "Нипы/Деревянные Болота/Умык.md",
-    "Нипы/Деревянные Болота/Уморгар.md",
+    "Нипы/Марта.md",
     "Нипы/Деревянные Болота/Утаргор.md",
-    "Нипы/Тимерия/Бор.md",
+    "Нипы/Бальтазар Корвус.md",
+    "Егор.md",
     "Нипы/Тимерия/Абрамович.md",
-    "Нипы/Деревянные Болота/Утариниан.md",
-    "лор_/Кхорновы владения/Война с культом Зелёного дракона на деревянных болотах.md",
-    "Нипы/Тимерия/Миваль.md",
-    "Нипы/Тимерия/Рамас.md",
-    "Нипы/Тимерия/Емен.md",
-    "Нипы/Тимерия/Егор.md",
-    "Нипы/Тимерия/Глер.md",
-    "Нипы/Тимерия/Валёк.md",
-    "Нипы/Тимерия/Бастон.md",
-    "Нипы/Тимерия/Анатолий.md",
+    "идеи/1.md",
     "организации/Отряд Яростного Пламени.md",
-    "организации/Отряд яростного пламяни.md",
+    "идеи/шаблон для перевода из одного формата в другой.md",
+    "Утаргор.md",
+    "Нипы/Кхорновы владения/Никита (Стражник номер 1).md",
     "Templates/Без названия.md",
-    "Нипы/Тимерия/Том.md",
+    "идеи/шаблон для ии.md",
+    "Нипы/Шнырктар.md",
+    "язык гоблинов.md",
+    "рассы/Терианцы.md",
+    "рассы/Некко.md",
+    "рассы/Люди.md",
+    "рассы/Зелёные драконы.md",
+    "рассы/Гоблины.md",
+    "организации/Франтишек.md",
+    "организации/Рэйксгвардия.md",
+    "организации/Парацельс.md",
+    "организации/Охотники Мандрэда (Mandreds Jäger).md",
+    "организации/Отряд яростное пламя.md",
     "организации",
     "места",
     "Нипы/Кхорновы владения",
