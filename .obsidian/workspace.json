@@ -27,26 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Матиш Шульц.md",
+                "file": "Нипы/Матиш Шульц.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "Матиш Шульц"
-            }
-          },
-          {
-            "id": "09a40746e117592e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "рассы/Гномы.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Гномы"
             }
           },
           {
@@ -64,17 +50,17 @@
             }
           },
           {
-            "id": "57efe38f38663340",
+            "id": "eeff36c28d80b7af",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Нипы/Тимерия/Джо.md",
+                "file": "Нипы/Марта.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Джо"
+              "title": "Марта"
             }
           }
         ],
@@ -174,6 +160,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Нипы/Матиш Шульц.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -192,6 +179,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Нипы/Матиш Шульц.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -234,6 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Нипы/Матиш Шульц.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -283,19 +272,19 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "819fa28976939e5d",
+  "active": "9e7310a0c27b8ede",
   "lastOpenFiles": [
-    "Матиш Шульц.md",
-    "рассы/Гномы.md",
-    "Нипы/Ночли.md",
-    "Нипы/Шнырк.md",
     "Нипы/Марта.md",
+    "Нипы/Териан Вагнер.md",
+    "Нипы/Ночли.md",
     "Нипы/Бальтазар Корвус.md",
     "Нипы/Тимерия/Джо.md",
-    "Нипы/Териан Вагнер.md",
+    "рассы/Гномы.md",
+    "Нипы/Матиш Шульц.md",
+    "Нипы/Шнырк.md",
     "Нипы/Шнырктар.md",
     "Нипы/Деревянные Болота/Удмур.md",
-    "Нипы/Умык.md",
+    "Нипы/Деревянные Болота/Умык.md",
     "Нипы/Деревянные Болота/Уморгар.md",
     "Нипы/Деревянные Болота/Утаргор.md",
     "Нипы/Тимерия/Бор.md",
