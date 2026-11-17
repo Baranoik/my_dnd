@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Без названия.md",
+                "file": "Матиш Шульц.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Без названия"
+              "title": "Матиш Шульц"
             }
           },
           {
@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -174,7 +174,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "рассы/Гномы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,7 +192,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "рассы/Гномы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -236,7 +234,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "рассы/Гномы.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -286,9 +283,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "09a40746e117592e",
+  "active": "819fa28976939e5d",
   "lastOpenFiles": [
-    "Без названия.md",
+    "Матиш Шульц.md",
+    "рассы/Гномы.md",
     "Нипы/Ночли.md",
     "Нипы/Шнырк.md",
     "Нипы/Марта.md",
@@ -313,7 +311,6 @@
     "Нипы/Тимерия/Бастон.md",
     "Нипы/Тимерия/Анатолий.md",
     "организации/Отряд Яростного Пламени.md",
-    "организации/Отряд яростного пламяни.md",
     "организации",
     "места",
     "Нипы/Кхорновы владения",
