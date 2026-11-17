@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Нипы/Деревянные Болота/Удмур.md",
+                "file": "Templates/нип new.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Удмур"
+              "title": "нип new"
             }
           },
           {
@@ -160,7 +160,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Нипы/Деревянные Болота/Удмур.md",
+                "file": "Templates/нип new.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -179,7 +179,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Нипы/Деревянные Болота/Удмур.md",
+                "file": "Templates/нип new.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -222,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Нипы/Деревянные Болота/Удмур.md",
+                "file": "Templates/нип new.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -274,6 +274,9 @@
   },
   "active": "9e7310a0c27b8ede",
   "lastOpenFiles": [
+    "Templates/нип.md",
+    "Templates/нип new.md",
+    "Нипы/Деревянные Болота/Удмур.md",
     "Нипы/Деревянные Болота/Уморгар.md",
     "Нипы/Деревянные Болота/Умык.md",
     "Нипы/Деревянные Болота/Утаргор.md",
@@ -288,7 +291,6 @@
     "Нипы/Тимерия/Джо.md",
     "рассы/Гномы.md",
     "Нипы/Шнырктар.md",
-    "Нипы/Деревянные Болота/Удмур.md",
     "Нипы/Тимерия/Бор.md",
     "Нипы/Тимерия/Абрамович.md",
     "лор_/Кхорновы владения/Война с культом Зелёного дракона на деревянных болотах.md",
@@ -298,8 +300,6 @@
     "Нипы/Тимерия/Егор.md",
     "Нипы/Тимерия/Глер.md",
     "Нипы/Тимерия/Валёк.md",
-    "Нипы/Тимерия/Бастон.md",
-    "Нипы/Тимерия/Анатолий.md",
     "организации",
     "места",
     "Нипы/Кхорновы владения",
