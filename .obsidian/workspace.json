@@ -8,16 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ad0cdf17b3989c71",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
-            }
-          },
-          {
             "id": "fa030387acafd64a",
             "type": "leaf",
             "state": {
@@ -234,8 +224,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ad0cdf17b3989c71",
+  "active": "fa030387acafd64a",
   "lastOpenFiles": [
+    "Pasted image 20260912011244.png",
     "организации/Душеки.md",
     "рассы/Гномы.md",
     "Нипы/Кхорновы владения/Алрик.md",
@@ -261,7 +252,6 @@
     "Нипы/Деревянные Болота/Удмур.md",
     "Нипы/Деревянные Болота/Ночли.md",
     "организации/Франтишек.md",
-    "Нипы/Деревянные Болота/Утариниан.md",
     "организации",
     "места",
     "Нипы/Кхорновы владения",
