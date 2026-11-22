@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "летописи/go.09.md",
+                "file": "летописи/on.11(+G.B).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "go.09"
+              "title": "on.11(+G.B)"
             }
           },
           {
@@ -251,6 +251,7 @@
   },
   "active": "f51dcbcf785f72c6",
   "lastOpenFiles": [
+    "летописи/go.09.md",
     "рассы/Гномы.md",
     "Нипы/Кхорновы владения/Рактак Вольный.md",
     "Pasted image 20260912011244.png",
