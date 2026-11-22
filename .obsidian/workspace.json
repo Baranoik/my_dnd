@@ -11,56 +11,17 @@
             "id": "fa030387acafd64a",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
-            }
-          },
-          {
-            "id": "f51dcbcf785f72c6",
-            "type": "leaf",
-            "state": {
               "type": "markdown",
               "state": {
-                "file": "летописи/on.11(+G.B).md",
+                "file": "Нипы/Кхорновы владения/Штучка.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "on.11(+G.B)"
-            }
-          },
-          {
-            "id": "8ea54f2e3b1a2d46",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Нипы/Кхорновы владения/Рактак Вольный.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Рактак Вольный"
-            }
-          },
-          {
-            "id": "b9accc9cafbef118",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "организации/Душеки.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Душеки"
+              "title": "Штучка"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -249,13 +210,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f51dcbcf785f72c6",
+  "active": "fa030387acafd64a",
   "lastOpenFiles": [
+    "организации/Душеки.md",
+    "Нипы/Кхорновы владения/Рактак Вольный.md",
+    "Нипы/Кхорновы владения/Штучка.md",
+    "летописи/on.11(+G.B).md",
     "летописи/go.09.md",
     "рассы/Гномы.md",
-    "Нипы/Кхорновы владения/Рактак Вольный.md",
     "Pasted image 20260912011244.png",
-    "организации/Душеки.md",
     "Нипы/Кхорновы владения/Алрик.md",
     "рассы/Гоблины.md",
     "Нипы/Кхорновы владения/Мориван.md",
@@ -276,8 +239,6 @@
     "Нипы/Деревянные Болота/Бальтазар Корвус.md",
     "Нипы/Деревянные Болота/Шнырк.md",
     "Нипы/Деревянные Болота/Удмур.md",
-    "Нипы/Деревянные Болота/Ночли.md",
-    "организации/Франтишек.md",
     "организации",
     "места",
     "Нипы/Кхорновы владения",
