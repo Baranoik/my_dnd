@@ -226,6 +226,8 @@
   },
   "active": "11b25d1b11580619",
   "lastOpenFiles": [
+    "tools/vault_export.txt",
+    "vault_export.txt",
     "tools/obsidian_export.sh",
     "tools",
     "obsidian_export.sh",
@@ -261,7 +263,6 @@
     "Нипы/Кхорновы владения",
     "Нипы/Тимерия",
     "Нипы/Деревянные Болота",
-    "лор_/Кхорновы владения",
-    "лор_"
+    "лор_/Кхорновы владения"
   ]
 }
