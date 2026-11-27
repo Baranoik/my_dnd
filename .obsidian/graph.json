@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "БОр",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -54,5 +54,5 @@
   "linkStrength": 1,
   "linkDistance": 152,
   "scale": 0.26669100254099415,
-  "close": true
+  "close": false
 }
