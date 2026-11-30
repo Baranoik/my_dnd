@@ -11,10 +11,14 @@
             "id": "59c0f48f1aacaa47",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "Нипы/Тимерия/Рамас.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Рамас"
             }
           }
         ]
@@ -208,7 +212,8 @@
   },
   "active": "59c0f48f1aacaa47",
   "lastOpenFiles": [
-    "of.11(P. F).md",
+    "Нипы/Шнырктар.md",
+    "летописи/of.11(P. F).md",
     "vault_export.txt",
     "Pasted image 20260912011244.png",
     "летописи/of.10(A.G.P.F).md",
