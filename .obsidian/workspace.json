@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "79fb20954b2a87b1",
+        "id": "a1e1e89f587bf32b",
         "type": "tabs",
         "children": [
           {
-            "id": "80069fc681025e99",
+            "id": "18b388a5bd5590aa",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "Нипы/Деревянные Болота/Утариниан.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Утариниан"
             }
           }
         ]
@@ -206,8 +213,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "80069fc681025e99",
+  "active": "18b388a5bd5590aa",
   "lastOpenFiles": [
+    "Нипы/Деревянные Болота/Утариниан.md",
     "летописи/go.09.md",
     "рассы/Гномы.md",
     "рассы/Каджиты.md",
@@ -219,7 +227,6 @@
     "рассы/Табакси.md",
     "рассы/Терианцы.md",
     "рассы/Унтерландцы.md",
-    "Нипы/Деревянные Болота/Утариниан.md",
     "Нипы/Кхорновы владения/Гиа.md",
     "Нипы/Деревянные Болота/Умык.md",
     "Нипы/Тимерия/Абрамович.md",
