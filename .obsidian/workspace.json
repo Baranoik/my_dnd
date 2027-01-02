@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "летописи/on.11(+G.B).md",
+                "file": "летописи/go.09.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "on.11(+G.B)"
+              "title": "go.09"
             }
           }
         ]
@@ -215,12 +215,13 @@
   },
   "active": "80069fc681025e99",
   "lastOpenFiles": [
-    "README.md",
-    "летописи/on.11(+G.B).md",
-    "летописи/of.11(P. F).md",
     "рассы/Гномы.md",
-    "рассы/Люди.md",
+    "рассы/Каджиты.md",
     "рассы/Скавены.md",
+    "летописи/on.11(+G.B).md",
+    "README.md",
+    "летописи/of.11(P. F).md",
+    "рассы/Люди.md",
     "рассы/Табакси.md",
     "рассы/Терианцы.md",
     "рассы/Унтерландцы.md",
@@ -244,7 +245,6 @@
     "tools/obsidian_export.sh",
     "tools",
     "Templates/нип new.md",
-    "Нипы/Шнырк.md",
     "Pasted image 20260912011244.png",
     "организации",
     "места",
