@@ -35,17 +35,10 @@
             "id": "aae9922aeed0b825",
             "type": "leaf",
             "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Карта структуры.canvas",
-                "viewState": {
-                  "x": 710,
-                  "y": 1551.5333109436037,
-                  "zoom": -1.2428565238961637
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Карта структуры"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           },
           {
