@@ -11,17 +11,10 @@
             "id": "80069fc681025e99",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "летописи/go.09.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "go.09"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ]
@@ -215,6 +208,7 @@
   },
   "active": "80069fc681025e99",
   "lastOpenFiles": [
+    "летописи/go.09.md",
     "рассы/Гномы.md",
     "рассы/Каджиты.md",
     "рассы/Скавены.md",
@@ -244,7 +238,6 @@
     "tools/vault_export.txt",
     "tools/obsidian_export.sh",
     "tools",
-    "Templates/нип new.md",
     "Pasted image 20260912011244.png",
     "организации",
     "места",
